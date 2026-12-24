@@ -1,0 +1,5 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": { "types": ["vite/client"], "noUncheckedIndexedAccess": true },
+  "include": ["./**/*.ts", "../shared/**/*.ts"]
+}
